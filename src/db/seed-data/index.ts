@@ -364,6 +364,18 @@ export const seedProjects: Project[] = [
     status: "live",
     featuredOnCv: false,
   }),
+  proj(9, {
+    slug: "telcosignal",
+    name: "Telco Signal API",
+    url: "https://telcosignal.khaw.cc",
+    category: "Flagship Platforms",
+    tagline: "Developer portal for a single API of mobile-network fraud signals.",
+    description:
+      "Banks and other participants ask mobile-network questions for fraud prevention, with consent checked on every request. Eight signals, such as SIM swap and device location. Sandbox only, with synthetic data.",
+    techStack: ["REST API", "OpenAPI"],
+    status: "beta",
+    featuredOnCv: false,
+  }),
 ];
 
 export const seedParts: BookPart[] = [

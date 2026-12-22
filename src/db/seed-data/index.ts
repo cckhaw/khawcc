@@ -376,6 +376,18 @@ export const seedProjects: Project[] = [
     status: "beta",
     featuredOnCv: false,
   }),
+  proj(10, {
+    slug: "duitrail",
+    name: "Duitrail",
+    url: "https://duitrail.khaw.cc",
+    category: "Utilities & Productivity",
+    tagline: "Automatic spending diary for DuitNow and eWallet payments, built for iPhone.",
+    description:
+      "Turns the payment alerts your iPhone already receives into a sorted, totalled spending diary, with nothing to type. It uses iOS Shortcuts automations, and is made for ringgit, DuitNow and Malaysian eWallets.",
+    techStack: ["iOS Shortcuts"],
+    status: "live",
+    featuredOnCv: false,
+  }),
 ];
 
 export const seedParts: BookPart[] = [
